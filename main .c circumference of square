@@ -1,0 +1,11 @@
+#include<stdio.h>
+int main () {
+    float side,area,circum;
+    printf("enter the value of a side:");
+    scanf("%f",&side);
+    area=side*side;
+    circum=4.& side;
+    printf("area of a square=%2f sqyare units:/n/n",area);
+    printf("circum ference of a squae =%2fsquare units /n",circum);
+    return 0;
+}
